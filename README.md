@@ -1,4 +1,4 @@
-# Merhaba, Ben Ahmet Faruk Uçar
+# Merhaba, Ben Ahmet Faruk Uçar! 👋
 
 ### Multiplatform Software Engineer | Tech Entrepreneur | Athletic Coach
 
@@ -16,28 +16,17 @@ Ben hem mobil hem de masaüstü ekosistemlerinde modern mimariler inşa eden, ç
 
 ## 🚀 Canlıdaki Projelerim
 
-* 🏆 **[HobTek](https://apps.apple.com/app/hobtek/id6789039592):** Spor antrenörleri ve sporcu velilerini tek bir platformda buluşturan, KMP altyapısıyla geliştirilmiş, hem Google Play hem de App Store'da yayında olan spor yönetim sistemi.
-* 📊 **SırUzmanı:** Sosyal hizmet uzmanları için geliştirdiğim, yerel öncelikli (offline-first) çalışabilen gelişmiş vaka analiz ve raporlama masaüstü uygulaması.
-* 🔄 **YES (Yaşam Ekosistemi Senkronizasyonu):** Günlük rutinleri, alışkanlıkları ve kişisel üretkenliği senkronize eden modern mobil habit-tracker.
+### 🏆 **HobTek (Sporcu Takip Sistemi)**
+Spor antrenörleri ve sporcu velilerini tek bir platformda buluşturan, KMP altyapısıyla geliştirilmiş spor yönetim sistemi.
+* 🍏 **[App Store'dan İndir](https://apps.apple.com/app/hobtek/id6789039592)**
+* 🤖 **[Google Play'den İndir](https://play.google.com/store/apps/details?id=com.hobtekswim.app)**
 
----
+### 🔄 **YES (Yaşam Ekosistemi Senkronizasyonu)**
+Günlük rutinleri, alışkanlıkları ve kişisel üretkenliği senkronize eden modern mobil habit-tracker.
+* 🤖 **[Google Play'den İndir](https://play.google.com/store/apps/details?id=com.afu.yes)**
 
-## 💻 Teknolojik Kaslarım
-
-| Alan | Teknolojiler |
-| :--- | :--- |
-| **Diller** | Kotlin, Swift, Java, SQL |
-| **Mobil / Masaüstü** | Kotlin Multiplatform, Compose Multiplatform, Jetpack Compose, SwiftUI |
-| **Arka Plan & Veri** | Firebase (Auth, Firestore, Cloud Functions, App Check), SQLite, Room |
-| **Mimari & Araçlar** | Clean Architecture, MVVM, Git, Cursor, Xcode, Android Studio |
-
----
-
-## 📬 Bana Ulaşın
-
-* ✍️ **Substack (Nodus Akademi):** İlişki dinamikleri ve psikolojik danışmanlık üzerine yazılarımı paylaştığım yayınım.
-
----
+### 📊 **SırUzmanı**
+Sosyal hizmet uzmanları için geliştirdiğim, yerel öncelikli (offline-first) çalışabilen gelişmiş vaka analiz ve raporlama masaüstü uygulaması.
 
 ---
 
@@ -50,6 +39,13 @@ Ben hem mobil hem de masaüstü ekosistemlerinde modern mimariler inşa eden, ç
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
   <img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white" />
 </p>
+
+---
+
+## 🌐 Sayfalarıma Göz Atın
+
+* ✍️ **Substack (Nodus Akademi):** [nodusakademi.substack.com](https://nodusakademi.substack.com) — İlişki dinamikleri ve psikolojik danışmanlık üzerine yazılarımı paylaştığım yayınım.
+* 📸 **HobTek Instagram:** [instagram.com/hobtekswim](https://www.instagram.com/hobtekswim?igsh=MTVtN3l4MTA5eTRt) — Spor yönetim platformumuzun güncel duyuruları ve sosyal medya hesabı.
 
 ---
 
