@@ -1,4 +1,4 @@
-# Merhaba, Ben Ahmet Faruk Uçar! 👋
+# Merhaba, Ben Ahmet Faruk Uçar
 
 ### Multiplatform Software Engineer | Tech Entrepreneur | Athletic Coach
 
