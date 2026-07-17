@@ -14,7 +14,12 @@ Ben hem mobil hem de masaüstü ekosistemlerinde modern mimariler inşa eden, ç
 
 ---
 
-## 🚀 Canlıdaki Projelerim
+## 🚀 Projelerim
+
+### 📦 **Bidoni (Saha Dağıtım & Sipariş CRM)**
+Su, tüp ve saha distribütörleri için geliştirilmiş, çevrimdışı öncelikli (offline-first) çalışan, KMP altyapılı bayi ve sipariş yönetim sistemi.
+* 🍏 **[App Store'dan İndir](https://apps.apple.com/app/bidoni/id...)** *(iOS Sürümü Canlıda / Çok Yakında!)*
+* 🤖 **[Google Play'den İndir](https://play.google.com/store/apps/details?id=com.hobteksoftware.bidoni)** *(14 Günlük Kapalı Test Sürecinde)*
 
 ### 🏆 **HobTek (Sporcu Takip Sistemi)**
 Spor antrenörleri ve sporcu velilerini tek bir platformda buluşturan, KMP altyapısıyla geliştirilmiş spor yönetim sistemi.
