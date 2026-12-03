@@ -1,4 +1,4 @@
-# Merhaba, Ben Ahmet Faruk Uçar 👋
+# Merhaba, Ben Ahmet Faruk Uçar 
 
 ### SportsTech Kurucusu | Kotlin Multiplatform Mobil Uygulama Geliştiricisi | Yüzme Antrenörü
 
@@ -10,7 +10,7 @@ Temel odak alanlarım: **Çapraz Platform (Cross-Platform) Geliştirme, Çevrimd
 
 ---
 
-## 🚀 Neler İnşa Ediyorum?
+## Neler İnşa Ediyorum?
 
 - **Çoklu Platform Mobil Uygulamalar:** Kotlin Multiplatform ve Compose Multiplatform ile tek kod tabanından beslenen, yerel (native) performanslı Android ve iOS uygulamaları.
 - **Masaüstü & Çevrimdışı Öncelikli Sistemler:** Yerel veri kalıcılığına ve deterministik raporlamaya dayanan, gizlilik odaklı masaüstü yazılımları.
@@ -19,7 +19,7 @@ Temel odak alanlarım: **Çapraz Platform (Cross-Platform) Geliştirme, Çevrimd
 
 ---
 
-## 📦 Öne Çıkan Ürünlerim
+##  Öne Çıkan Ürünlerim
 
 ### 1. HobTek — Sporcu Takip ve Akademi Yönetim Platformu
 
